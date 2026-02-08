@@ -58,7 +58,7 @@ export default function Home() {
                 <h3 className="text-xl font-bold my-2"> Will you be my valentine? </h3>
 
                 {/* The buttons */}
-                <div className="relative inline-flex">
+                <div className="relative flex items-center justify-center">
                   <button 
                     type="button"
                     style={{

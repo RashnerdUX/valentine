@@ -43,6 +43,9 @@ export default function Home() {
     <>
       <main className="relative flex flex-col items-center justify-center">
         <div className="flex flex-col justify-center items-center min-h-screen max-w-2xs overflow-visible">
+          <h1 className="text-2xl font-bold mb-2">
+            {hasAgreed ? "I love you so much" : "Hey Lamisi"}
+          </h1>
           {/* The images/gifs */}
           <div>
           {
@@ -74,7 +77,7 @@ export default function Home() {
 
                   <button 
                     type="button"
-                    className={`py-2 px-4 rounded-lg absolute left-full ml-2 bg-gray-300 font-medium hover:bg-gray-400 transition-colors ${noCount > 1 ? '' : ''}`}
+                    className={`py-2 px-4 rounded-lg ml-2 bg-gray-300 font-medium hover:bg-gray-400 transition-colors ${noCount >= 1 ? 'absolute left-full' : ''}`}
                     onClick={handleNoClick}
                     style={{
                       whiteSpace: 'nowrap',

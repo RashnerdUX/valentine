@@ -44,19 +44,19 @@ export default function Home() {
       <main className="relative flex flex-col items-center justify-center">
         <div className="flex flex-col justify-center items-center min-h-screen max-w-2xs overflow-visible">
           <h1 className="text-2xl font-bold mb-2">
-            {hasAgreed ? "I love you so much" : "Hey Lamisi"}
+            {hasAgreed ? "I love you so much" : "Hey Labisi"}
           </h1>
           {/* The images/gifs */}
           <div>
           {
             hasAgreed ? (
               <div className="flex flex-col justify-center items-center">
-                <img src="gifs/fireworks-exploding-heart.gif" alt="Fireworks exploding hearts" />
+                <img src="/gifs/fireworks-exploding-heart.gif" alt="Fireworks exploding hearts" />
                 <h3 className="text-xl font-bold"> Yayyyyy </h3>
               </div>
             ) : (
               <div className="flex flex-col justify-center items-center">
-                <img src="gifs/minonlove.gif" alt="Minions love meme" />
+                <img src="/gifs/minonlove.gif" alt="Minions love meme" />
 
                 <h3 className="text-xl font-bold my-2"> Will you be my valentine? </h3>
 
